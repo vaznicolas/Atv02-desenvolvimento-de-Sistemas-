@@ -1,0 +1,14 @@
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\bin\Debug\net10.0\atv02de20.exe
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\bin\Debug\net10.0\atv02de20.deps.json
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\bin\Debug\net10.0\atv02de20.runtimeconfig.json
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\bin\Debug\net10.0\atv02de20.dll
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\bin\Debug\net10.0\atv02de20.pdb
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\obj\Debug\net10.0\atv02de20.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\obj\Debug\net10.0\atv02de20.AssemblyInfoInputs.cache
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\obj\Debug\net10.0\atv02de20.AssemblyInfo.cs
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\obj\Debug\net10.0\atv02de20.csproj.CoreCompileInputs.cache
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\obj\Debug\net10.0\atv02de20.dll
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\obj\Debug\net10.0\refint\atv02de20.dll
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\obj\Debug\net10.0\atv02de20.pdb
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\obj\Debug\net10.0\atv02de20.genruntimeconfig.cache
+C:\Users\pacat\OneDrive\Documentos\Desenvolvimento de Sist\atv02de20\obj\Debug\net10.0\ref\atv02de20.dll
